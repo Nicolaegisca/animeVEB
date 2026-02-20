@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover and browse anime - filter by genre, year, and search.">
+    <title>Anime</title>
+    <link rel="stylesheet" href="anime.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&family=Sen:wght@400;700;800&display=swap">
+    <script src="anime.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <div class="navbar">
+            <div class="navbar-container">
+                <div class="logo-container">
+                    <button class="navbar-menu-toggle" aria-label="Open menu" type="button"><i
+                            class="fas fa-bars"></i></button>
+                    <h1 class="logo"><a href="anime.html" class="logo-link">Anime</a></h1>
+                </div>
+                <div class="menu-container">
+                    <ul class="menu-list">
+                        <li class="menu-item"><a href="anime.html" class="menu-link">Home</a></li>
+                        <li class="menu-item has-dropdown">
+                            Categories
+                            <ul class="menu-dropdown-list">
+                                <li><a href="browse.html?category=Anime" class="menu-dropdown-item">Anime</a></li>
+                                <li><a href="browse.html?category=Manga" class="menu-dropdown-item">Manga</a></li>
+                                <li><a href="browse.html?category=Light Novel" class="menu-dropdown-item">Light
+                                        Novel</a>
+                                </li>
+                                <li><a href="browse.html?category=Movie" class="menu-dropdown-item">Movie</a></li>
+                            </ul>
+                        </li>
+                        <li class="menu-item has-dropdown">
+                            Genres
+                            <ul class="menu-dropdown-list">
+                                <li><a href="browse.html?genre=Action" class="menu-dropdown-item">Action</a></li>
+                                <li><a href="browse.html?genre=Adventure" class="menu-dropdown-item">Adventure</a></li>
+                                <li><a href="browse.html?genre=Comedy" class="menu-dropdown-item">Comedy</a></li>
+                                <li><a href="browse.html?genre=Drama" class="menu-dropdown-item">Drama</a></li>
+                                <li><a href="browse.html?genre=Fantasy" class="menu-dropdown-item">Fantasy</a></li>
+                                <li><a href="browse.html?genre=Horror" class="menu-dropdown-item">Horror</a></li>
+                                <li><a href="browse.html?genre=Romance" class="menu-dropdown-item">Romance</a></li>
+                                <li><a href="browse.html?genre=Sci-Fi" class="menu-dropdown-item">Sci-Fi</a></li>
+                                <li><a href="browse.html?genre=Supernatural" class="menu-dropdown-item">Supernatural</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="menu-item has-dropdown">
+                            Years
+                            <ul class="menu-dropdown-list">
+                                <li><a href="browse.html?year=2026" class="menu-dropdown-item">2026</a></li>
+                                <li><a href="browse.html?year=2025" class="menu-dropdown-item">2025</a></li>
+                                <li><a href="browse.html?year=2024" class="menu-dropdown-item">2024</a></li>
+                                <li><a href="browse.html?year=2023" class="menu-dropdown-item">2023</a></li>
+                                <li><a href="browse.html?year=2022" class="menu-dropdown-item">2022</a></li>
+                                <li><a href="browse.html?year=2021" class="menu-dropdown-item">2021</a></li>
+                            </ul>
+                        </li>
+                        <li class="menu-item"><a href="#" class="open-popup">Contacts</a></li>
+                    </ul>
+                </div>
+                <div class="search-container">
+                    <form class="search-form" action="browse.html" method="get">
+                        <input type="search" class="search-input" name="search" placeholder="Search anime..."
+                            aria-label="Search anime">
+                        <button type="submit" class="search-button" aria-label="Search">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                </div>
+                <div class="profile-container">
+                    <div class="profile-trigger">
+                        <img class="profile-picture" src="img/profile.jpg" alt="Profile">
+                        <div class="profile-text-container">
+                            <span class="profile-text">Profile</span>
+                            <i class="fas fa-caret-down profile-caret"></i>
+                        </div>
+                    </div>
+                    <div class="profile-dropdown">
+                        <div class="profile-dropdown-header">
+                            <img class="profile-dropdown-avatar" src="img/profile.jpg" alt="Profile">
+                            <div class="profile-dropdown-info">
+                                <span class="profile-dropdown-name">Anime Fan</span>
+                                <span class="profile-dropdown-email">user@anime.com</span>
+                            </div>
+                        </div>
+                        <div class="profile-dropdown-divider"></div>
+                        <a href="#" class="profile-dropdown-item"><i class="fas fa-user"></i> Account</a>
+                        <a href="#" class="profile-dropdown-item"><i class="fas fa-heart"></i> My List</a>
+                        <a href="#" class="profile-dropdown-item"><i class="fas fa-cog"></i> Settings</a>
+                        <div class="profile-dropdown-divider"></div>
+                        <div class="profile-dropdown-item profile-theme-toggle">
+                            <i class="fas fa-moon theme-icon" aria-hidden="true"></i>
+                            <span>Dark Mode</span>
+                        </div>
+                        <a href="#" class="profile-dropdown-item profile-logout"><i class="fas fa-sign-out-alt"></i>
+                            Logout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="sidebar">
+            <button class="sidebar-close" aria-label="Close menu" type="button"><i class="fas fa-times"></i></button>
+            <nav class="sidebar-menu">
+                <ul class="sidebar-menu-list">
+                    <li><a href="anime.html" class="sidebar-menu-item">Home</a></li>
+                    <li class="sidebar-menu-dropdown">
+                        <span class="sidebar-menu-item">Categories</span>
+                        <ul class="sidebar-dropdown-list">
+                            <li><a href="browse.html?category=Anime">Anime</a></li>
+                            <li><a href="browse.html?category=Manga">Manga</a></li>
+                            <li><a href="browse.html?category=Light Novel">Light Novel</a></li>
+                            <li><a href="browse.html?category=Movie">Movie</a></li>
+                        </ul>
+                    </li>
+                    <li class="sidebar-menu-dropdown">
+                        <span class="sidebar-menu-item">Genres</span>
+                        <ul class="sidebar-dropdown-list">
+                            <li><a href="browse.html?genre=Action">Action</a></li>
+                            <li><a href="browse.html?genre=Adventure">Adventure</a></li>
+                            <li><a href="browse.html?genre=Comedy">Comedy</a></li>
+                            <li><a href="browse.html?genre=Drama">Drama</a></li>
+                            <li><a href="browse.html?genre=Fantasy">Fantasy</a></li>
+                            <li><a href="browse.html?genre=Horror">Horror</a></li>
+                            <li><a href="browse.html?genre=Romance">Romance</a></li>
+                            <li><a href="browse.html?genre=Sci-Fi">Sci-Fi</a></li>
+                            <li><a href="browse.html?genre=Supernatural">Supernatural</a></li>
+                        </ul>
+                    </li>
+                    <li class="sidebar-menu-dropdown">
+                        <span class="sidebar-menu-item">Years</span>
+                        <ul class="sidebar-dropdown-list">
+                            <li><a href="browse.html?year=2026">2026</a></li>
+                            <li><a href="browse.html?year=2025">2025</a></li>
+                            <li><a href="browse.html?year=2024">2024</a></li>
+                            <li><a href="browse.html?year=2023">2023</a></li>
+                            <li><a href="browse.html?year=2022">2022</a></li>
+                            <li><a href="browse.html?year=2021">2021</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="sidebar-menu-item open-popup">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="sidebar-overlay" aria-hidden="true"></div>
+        <div class="popup" id="contact-popup">
+            <div class="popup-content">
+                <a href="#" class="close-popup" title="Close" aria-label="Close"><i class="fas fa-times"></i></a>
+                <h1>Contact Us</h1>
+                <form class="contact-form" action="#" method="post">
+                    <div class="contact-form-group">
+                        <label for="contact-name">Name</label>
+                        <input type="text" id="contact-name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="contact-form-group">
+                        <label for="contact-email">Email</label>
+                        <input type="email" id="contact-email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="contact-form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" name="message" placeholder="Enter your message" rows="5"
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="contact-form-button">Submit</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <main>
+    <div class="container">
+        <div class="content-container">
+            <div class="featured-content">
+                <h1 class="featured-title">Anime</h1>
+                <p class="featured-description">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repudiandae,
+                    aliquid adipisci sunt itaque impedit voluptatibus tempora accusamus illo quaerat assumenda
+                    inventore, earum vero esse nulla odit eius, incidunt nemo omnis.
+                    Corporis, totam dolores? Iusto provident dolorum assumenda animi aliquid sequi. Neque ducimus iusto,
+                    ea labore ipsum aspernatur officia eum! Ex tempore delectus at. Sunt ipsum dolorum facilis labore
+                    sapiente quae.
+                    Veritatis optio earum provident reprehenderit dolorem quos exercitationem nihil assumenda!
+                    Aspernatur repellat voluptate, sint officia iusto ab hic praesentium quas. Iusto doloribus
+                    blanditiis iste velit odit dolore excepturi omnis aut. quos.</p>
+                <button class="featured-button">WATCH</button>
+            </div>
+            <div class="movie-list-container">
+                <h1 class="movie-list-title" id="movie-list-title">New Releases</h1>
+                <div class="movie-list-wrapper">
+                    <div class="movie-list">
+                        <div class="movie-list-item" data-genre="Action,Fantasy" data-year="2026"
+                            data-href="Douluo Dalu Jiandao Chen Xin.html">
+                            <img class="movie-list-item-img" src="img/Douluo Dalu Jiandao Chen Xin.jpg"
+                                alt="Douluo Dalu Jiandao Chen Xin">
+                            <span class="movie-list-item-title">Douluo Dalu Jiandao Chen Xin</span>
+                            <span class="movie-list-item-genre">Action · Fantasy</span>
+                            <span class="movie-list-item-date">Released: 2026</span>
+                            <p class="movie-list-item-description">Lorem ipsum dolor sit amet consectetur adipisicing
+                                elit. Quisquam, quos.</p>
+                        </div>
+                        <div class="movie-list-item" data-genre="Action,Supernatural" data-year="2026">
+                            <img class="movie-list-item-img" src="img/Fatestrange Fake.jpg" alt="Fatestrange Fake">
+                            <span class="movie-list-item-title">Fatestrange Fake</span>
+                            <span class="movie-list-item-genre">Action · Supernatural</span>
+                            <span class="movie-list-item-date">Released: 2026</span>
+                            <p class="movie-list-item-description">Lorem ipsum dolor sit amet consectetur adipisicing
+                                elit. Quisquam, quos.</p>
+                        </div>
+                        <div class="movie-list-item" data-genre="Romance,Drama" data-year="2025">
+                            <img class="movie-list-item-img" src="img/Guangyin Zhi Wai.png" alt="Guangyin Zhi Wai">
+                            <span class="movie-list-item-title">Guangyin Zhi Wai</span>
+                            <span class="movie-list-item-genre">Romance · Drama</span>
+                            <span class="movie-list-item-date">Released: 2025</span>
+                            <p class="movie-list-item-description">Lorem ipsum dolor sit amet consectetur adipisicing
+                                elit. Quisquam, quos.</p>
+                        </div>
+                        <div class="movie-list-item" data-genre="Action,Fantasy" data-year="2025">
+                            <img class="movie-list-item-img" src="img/Jigokuraku.jpg" alt="Jigokuraku">
+                            <span class="movie-list-item-title">Jigokuraku</span>
+                            <span class="movie-list-item-genre">Action · Fantasy</span>
+                            <span class="movie-list-item-date">Released: 2025</span>
+                            <p class="movie-list-item-description">Lorem ipsum dolor sit amet consectetur adipisicing
+                                elit. Quisquam, quos.</p>
+                        </div>
+                        <div class="movie-list-item" data-genre="Action,Fantasy" data-year="2024">
+                            <img class="movie-list-item-img" src="img/Jujutsu Kaisen Shimetsu Kaiyuu - Zenpen.jpg"
+                                alt="Jujutsu Kaisen Shimetsu Kaiyuu - Zenpen">
+                            <span class="movie-list-item-title">Jujutsu Kaisen Shimetsu Kaiyuu - Zenpen</span>
+                            <span class="movie-list-item-genre">Action · Fantasy</span>
+                            <span class="movie-list-item-date">Released: 2024</span>
+                            <p class="movie-list-item-description">Lorem ipsum dolor sit amet consectetur adipisicing
+                                elit. Quisquam, quos.</p>
+                        </div>
+                        <div class="movie-list-item" data-genre="Action,Sci-Fi" data-year="2024">
+                            <img class="movie-list-item-img" src="img/Trigun Stargaze.jpg" alt="Trigun Stargaze">
+                            <span class="movie-list-item-title">Trigun Stargaze</span>
+                            <span class="movie-list-item-genre">Action · Sci-Fi</span>
+                            <span class="movie-list-item-date">Released: 2024</span>
+                            <p class="movie-list-item-description">Lorem ipsum dolor sit amet consectetur adipisicing
+                                elit. Quisquam, quos.</p>
+                        </div>
+                        <div class="movie-list-item" data-genre="Action,Adventure" data-year="2023">
+                            <img class="movie-list-item-img" src="img/Yuusha Party wo Oidasareta Kiyoubinbou.jpg"
+                                alt="Yuusha Party wo Oidasareta Kiyoubinbou">
+                            <span class="movie-list-item-title">Yuusha Party wo Oidasareta Kiyoubinbou</span>
+                            <span class="movie-list-item-genre">Action · Adventure</span>
+                            <span class="movie-list-item-date">Released: 2023</span>
+                            <p class="movie-list-item-description">Lorem ipsum dolor sit amet consectetur adipisicing
+                                elit. Quisquam, quos.</p>
+                        </div>
+                    </div>
+                </div>
+                <i class="arrow arrow-left fas fa-chevron-left"></i>
+                <i class="arrow arrow-right fas fa-chevron-right"></i>
+            </div>
+        </div>
+    </div>
+    </main>
+    
+    <footer>
+        <div class="footer-container">
+            <p class="footer-text">© 2026 Anime. All rights reserved.</p>
+            <div class="footer-social-media">
+                <a href="#" class="footer-social-media-item" title="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+                <a href="#" class="footer-social-media-item" title="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                <a href="#" class="footer-social-media-item" title="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" class="footer-social-media-item" title="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

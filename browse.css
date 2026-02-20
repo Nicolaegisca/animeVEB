@@ -1,0 +1,59 @@
+.movie-list-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.browse-content .movie-list-container {
+    padding: 0 50px 50px;
+    margin-top: 0px;
+    height: 150px;
+}
+
+.browse-content .movie-list-wrapper {
+    overflow: visible;
+}
+
+.browse-content .movie-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    height: auto;
+    transform: none;
+}
+
+.browse-content .movie-list-item {
+    margin-right: 0;
+    flex-shrink: unset;
+}
+
+.browse-content .movie-list-item-img {
+    width: 100%;
+    height: 280px;
+}
+
+@media only screen and (max-width: 768px) {
+    .browse-content .movie-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+
+    .browse-content .movie-list-item-img {
+        height: 200px;
+    }
+}
+
+@media only screen and (max-width: 576px) {
+    .browse-content .movie-list {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .browse-content .movie-list-item-img {
+        height: 220px;
+    }
+
+    .browse-content .movie-list-container {
+        padding: 0 20px 40px;
+    }
+}
